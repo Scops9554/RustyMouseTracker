@@ -1,0 +1,9 @@
+/Users/danieldevries/rustprojects/mousetracker/target/debug/deps/mouse_position-c70928c3a0145462.d: /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/lib.rs /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/impl_linux.rs /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/impl_windows.rs /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/impl_macos.rs /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/mouse_position.rs
+
+/Users/danieldevries/rustprojects/mousetracker/target/debug/deps/libmouse_position-c70928c3a0145462.rmeta: /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/lib.rs /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/impl_linux.rs /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/impl_windows.rs /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/impl_macos.rs /Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/mouse_position.rs
+
+/Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/lib.rs:
+/Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/impl_linux.rs:
+/Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/impl_windows.rs:
+/Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/impl_macos.rs:
+/Users/danieldevries/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mouse_position-0.1.4/src/mouse_position.rs:
