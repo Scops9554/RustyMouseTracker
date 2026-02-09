@@ -1,1 +1,1 @@
-/Users/danieldevries/rustprojects/mousetracker/target/debug/mousetracker: /Users/danieldevries/rustprojects/mousetracker/src/main.rs
+/Users/danieldevries/rustprojects/RustMouseTracker/target/debug/mousetracker: /Users/danieldevries/rustprojects/RustMouseTracker/src/main.rs
